@@ -28,4 +28,10 @@ nav a {
 
 main {
   padding: 20px;
+
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
 }
